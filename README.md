@@ -1,7 +1,7 @@
 # ⋆ Hi, I'm **Zara**!
 
-I’m a student specialising in **web developement**, working to expand  
-my skills in game developement, AI machine learning, and automation.
+I’m a student specialising in **web developement** and **automation**, working to expand  
+my skills in game developement and AI machine learning.
 
 I’m also the Head of Operations of a brand called **PRAX**, and it's sub brand **CONNECT**. My team specialises in automations that optimise our client's businesses, with additional services for personalised branding and web/software developement.
 
@@ -41,5 +41,5 @@ As the job industry developes, I'm looking into expanding my understanding of au
 ## .ᐣ **INTERESTED IN KNOWING MORE?**  
 Let's **CONNECT**! Contact me personally or contact our company for more services in automation and branding.
 
-Company Email: info@connectprax.com  
+Company Emails: CONNECT - info@connectprax.com  |  PRAX - info@prax.company
 Personal Email: zarajarral699@gmail.com
