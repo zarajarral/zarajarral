@@ -1,45 +1,56 @@
-# ⋆ Hi, I'm **Zara**!
 
-I’m a student specialising in **web developement** and **automation**, working to expand  
-my skills in game developement and AI machine learning.
+<table>
+<tr>
+<td valign="middle">
 
-I’m also the Head of Operations of a brand called **PRAX**, and it's sub brand **CONNECT**. My team specialises in automations that optimise our client's businesses, with additional services for personalised branding and web/software developement.
+### `zara@github:~$ whoami`
 
----
-## < / > **TECH STACK**  
+Hey, I’m Zara! I’m a co-founder of PRAX. We’re the tech team for early-stage founders building their first product and small businesses that need anything from a website or booking system to custom dashboards, software, and AI automation.
 
-### **Imperative Languages**
-JavaScript • Python • C++ • Liquid  
+I’ve set up AI agents with OpenClaw and built agents of my own.
 
-### **Declaritive Languages**
-HTML / CSS
+Outside of work, I’m a huge game enthusiast! I’m looking forward to making more games of my own.
 
-### **Frameworks & Libraries**
-React / React Vite  
+</td>
+<td valign="middle">
+<pre>
+                    _.oo.
+                 _.u[[/;:,.         .odMMMMMM'
+              .o888UU[[[/;:-.  .o@P^    MMM^
+             oN88888UU[[[/;::-.        dP^
+            dNMMNN888UU[[[/;:--.   .o@P^
+           ,MMMMMMN888UU[[/;::-. o@^
+           NNMMMNN888UU[[[/~.o@P^
+           888888888UU[[[/o@^-..
+          oI8888UU[[[/o@P^:--..
+       .@^  YUU[[[/o@^;::---..
+     oMP     ^/o@P^;:::---..
+  .dMMM    .o@^ ^;::---...
+ dMMMMMMM@^`       `^^^^
+YMMMUP^
+ ^^
+</pre>
+</td>
+</tr>
+</table>
 
-### **Platforms & Services**
-Firebase • Git & GitHub • Shopify • WordPress • Netlify  
+```text
+zara@github:~\$ cat stack.txt
 
----
-##  ๋࣭ ⭑ **MORE ABOUT ME**  
+Languages    JavaScript, Python, Java, C++, Liquid
+Web          HTML, CSS, React, Vite
+Platforms    Firebase, Supabase, Shopify, WordPress
+Automation   Zapier, n8n, Make
 
-As the job industry developes, I'm looking into expanding my understanding of automation and also pursue my desire of learning more in game dev. Here's what I've tackled so far :)
+zara@github:~\$ _
+```
 
-### **AI / Automation**
-- Zapier Automations  
-- N8N Automations  
-- AI Machine learning (Python)
+```text
+zara@github:~$ cat stack.txt
 
-### **Game Developement**
-- Pygame  
-- Blender
-- Asperite
-- Piskel  
-- Game maker studio 2
+Languages    JavaScript, Python, Java, C++, Liquid
+Web          HTML, CSS, React, Vite
+Platforms    Firebase, Supabase, Shopify, WordPress
+Automation   Zapier, n8n, Make
+```
 
----
-## .ᐣ **INTERESTED IN KNOWING MORE?**  
-Let's **CONNECT**! Contact me personally or contact our company for more services in automation and branding.
-
-Company Emails: CONNECT - info@connectprax.com  |  PRAX - info@prax.company
-Personal Email: zarajarral699@gmail.com
