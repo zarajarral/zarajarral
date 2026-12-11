@@ -38,12 +38,12 @@ Automation   Zapier, n8n, Make
 
 <h3 align="center"><code>zara@github:~$ ping zara</code></h3>
 
-<p align="center">Have something cool in mind? Send me a signal.</p>
+<p align="center">Have something cool in mind? Send me a signal ;)</p>
 
 <p align="center">
-  <a href="mailto:zara.jarral@prax.company">Email me</a>
-  ·
-  <a href="https://www.linkedin.com/in/zarajarral/">LinkedIn</a>
+  <a href="mailto:zara.jarral@prax.company"><img src="https://img.shields.io/badge/Email%20me-76589C?style=flat-square" alt="Email me"></a>
+  &nbsp; ✦ &nbsp;
+  <a href="https://www.linkedin.com/in/zarajarral/"><img src="https://img.shields.io/badge/LinkedIn-76589C?style=flat-square" alt="LinkedIn"></a>
 </p>
 
 <p align="center">
